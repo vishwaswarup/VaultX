@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VaultX - Your Personal Password Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="lock-icon.png">
+  </head>
+  <body>
+    <nav>
+      <div class="logo">VaultX</div>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/">About us</a></li>
+        <li><a href="/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <!-- Hero Section -->
+      <div class="hero-section">
+        <h1>Welcome to VaultX</h1>
+        <p class="hero-text">
+          Welcome to Your Secure Vault 🔐 Manage all your passwords in one safe
+          place. Your data is encrypted, protected, and always accessible only to
+          you. Stay secure and organized with ease.
+        </p>
+      </div>
+
+      <!-- Passwords Table Section -->
+      <div class="passwords-section">
+        <h2>Your Passwords</h2>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Website</th>
+                <th>Username</th>
+                <th>Password</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="passwords-body">
+              <!-- Passwords will be dynamically inserted here -->
+            </tbody>
+          </table>
+          <div class="empty-state" id="empty-state">
+            <p>🔒 No passwords saved yet. Add your first password below!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Add Password Form Section -->
+      <div class="form-section">
+        <h2>Add a Password</h2> 
+        <form id="password-form">
+          <div class="form-group">
+            <label for="website">Website</label>
+            <input type="text" name="website" id="website" placeholder="e.g., google.com" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" name="username" id="username" placeholder="e.g., vishwaswarup.756@gmail.com" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" placeholder="enter your password" required>
+          </div>
+          
+          <button class="btn btn-submit" type="submit">Add Password</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
